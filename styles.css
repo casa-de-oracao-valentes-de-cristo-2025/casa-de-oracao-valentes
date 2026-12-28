@@ -25,10 +25,7 @@ body {
     system-ui,
     sans-serif;
 }
-h1,
-h2,
-h3,
-.t {
+h1, h2, h3, .t {
   font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   font-weight: 800;
   line-height: 1.1;
@@ -138,15 +135,10 @@ section {
   border-radius: 99px;
   background: var(--go);
   color: #fff;
-  font:
-    800 1.2rem/1.2 "Plus Jakarta Sans",
-    sans-serif;
+  font: 800 1.2rem/1.2 "Plus Jakarta Sans", sans-serif;
   text-align: center;
   text-decoration: none;
-  transition:
-    transform 0.2s,
-    background 0.2s,
-    box-shadow 0.2s;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
 }
 .cta:hover {
   background: #12632f;
@@ -224,8 +216,7 @@ section {
 .centro {
   text-align: center;
 }
-.centro .cta,
-.centro .sob {
+.centro .cta, .centro .sob {
   margin-inline: auto;
 }
 .centro .cta {
@@ -337,8 +328,7 @@ details p {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, #e3eef5 30%, #fbfdfe 50%, #e3eef5 70%) 0
-    0/250% 100%;
+  background: linear-gradient(100deg, #e3eef5 30%, #fbfdfe 50%, #e3eef5 70%) 00/250% 100%;
   animation: brilho 1.4s linear infinite;
 }
 @keyframes brilho {
@@ -366,9 +356,7 @@ address {
   border-radius: 99px;
   background: #fff;
   color: var(--ink);
-  font:
-    800 1rem "Plus Jakarta Sans",
-    sans-serif;
+  font: 800 1rem "Plus Jakarta Sans", sans-serif;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -441,9 +429,7 @@ footer {
   .surge {
     opacity: 0;
     transform: translateY(22px);
-    transition:
-      opacity 0.6s,
-      transform 0.6s;
+    transition: opacity 0.6s, transform 0.6s;
   }
   .surge.visivel {
     opacity: 1;
@@ -514,9 +500,7 @@ footer {
 }
 .cta small {
   display: block;
-  font:
-    400 0.85rem "DM Sans",
-    sans-serif;
+  font: 400 0.85rem "DM Sans", sans-serif;
   opacity: 0.92;
 }
 .cta i.seta {
@@ -741,16 +725,12 @@ footer {
   background: #fdeceb;
   color: #9b1c13;
   text-decoration: none;
-  font:
-    800 1rem/1.2 "Plus Jakarta Sans",
-    sans-serif;
+  font: 800 1rem/1.2 "Plus Jakarta Sans", sans-serif;
   white-space: nowrap;
 }
 .sos small {
   display: block;
-  font:
-    600 0.75rem "DM Sans",
-    sans-serif;
+  font: 600 0.75rem "DM Sans", sans-serif;
 }
 .sos svg {
   width: 22px;
@@ -777,9 +757,7 @@ footer {
 h1 .local {
   display: block;
   margin-bottom: 14px;
-  font:
-    600 0.85rem "DM Sans",
-    sans-serif;
+  font: 600 0.85rem "DM Sans", sans-serif;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-2);
